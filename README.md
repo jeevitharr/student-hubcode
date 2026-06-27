@@ -1,2 +1,1 @@
 # student-hubcode
-hub code
